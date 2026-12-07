@@ -1,0 +1,23 @@
+# Núcleo (local y CI)
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+scipy>=1.11
+openpyxl>=3.1
+matplotlib>=3.8
+seaborn>=0.13
+pytest>=8
+jupyter
+
+# LLM por API (Gemini / Groq con endpoint compatible con OpenAI)
+openai>=1.40
+python-dotenv>=1.0
+
+# Fine-tuning (en Colab ya vienen torch y transformers)
+transformers>=4.46
+datasets>=2.20
+accelerate>=0.33
+torch
+
+# Demo
+gradio>=4.40
