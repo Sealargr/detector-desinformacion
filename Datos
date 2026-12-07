@@ -1,0 +1,3 @@
+     train:  676 noticias | % falsas = 50.0%
+validacion:  294 noticias | % falsas = 48.0%
+      test:  572 noticias | % falsas = 50.0%
