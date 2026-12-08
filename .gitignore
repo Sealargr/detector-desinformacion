@@ -8,3 +8,4 @@ data/processed/*.csv
 models/
 results/predicciones/*_cache.jsonl
 *.egg-info/
+.vscode/
